@@ -1,0 +1,19 @@
+{
+  "name": "wacrm-baileys-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight local Baileys WhatsApp bridge for wacrm (QR login, history sync, real-time two-way messaging).",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.2.4",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
